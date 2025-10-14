@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário - Loja de Maquiagem</title>
+    <style>
+        .center-img {
+            display: block;
+            margin: 0 auto 20px auto;
+            max-width: 300px;
+        }
+        .empresa {
+            text-align: center;
+            font-size: 2em;
+            font-family: 'Arial', sans-serif;
+            color: #b94c7a;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="empresa">Encanto Make</div>
+    <img src="https://cdn.awsli.com.br/600x1000/1794/1794814/produto/94849806/f21c5714c8.jpg" alt="Maquiagem" class="center-img">
+    <h1>Formulário de Cadastro - Loja de Maquiagem</h1>
+    <form action="#" method="post" autocomplete="on">
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome" required autocomplete="name"><br><br>
+
+        <label for="email">E-mail:</label><br>
+        <input type="email" id="email" name="email" required autocomplete="email"><br><br>
+
+        <label for="produto">Produto de Interesse:</label><br>
+        <select id="produto" name="produto" required>
+            <option value="">Selecione</option>
+            <option value="batom">Batom</option>
+            <option value="base">Base</option>
+            <option value="rimel">Rímel</option>
+            <option value="blush">Blush</option>
+            <option value="paleta">Paleta de Sombras</option>
+        </select><br><br>
+
+        <label for="quantidade">Quantidade:</label><br>
+        <input type="number" id="quantidade" name="quantidade" min="1" required><br><br>
+
+        <label for="comentario">Comentário:</label><br>
+        <textarea id="comentario" name="comentario" rows="4" cols="40"></textarea><br><br>
+
+        <button type="submit">Enviar</button>
+    </form>
+    <a href="index.html">Voltar para página principal</a>
+</body>
+</html>
